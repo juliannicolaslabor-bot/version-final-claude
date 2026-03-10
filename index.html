@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="K-MION Location – Réservez votre camion en moins d'une minute. Véhicules 3m3, 12m3, 20m3. Saint-Ouen-l'Aumône." />
+  <title>K-MION Location – Réservation rapide</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ░░ AMBIENT BACKGROUND LAYERS ░░ -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="bg-halo bg-halo--red"></div>
+    <div class="bg-halo bg-halo--blue"></div>
+    <div class="bg-halo bg-halo--red2"></div>
+    <div class="bg-noise"></div>
+  </div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav class="navbar" role="navigation" aria-label="Navigation principale">
+    <a href="#" class="nav-logo" aria-label="K-MION Location – Accueil">
+      <img src="assets/logo.png" alt="K-MION Location" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+      <span class="logo-fallback" style="display:none">
+        <span class="logo-k">K</span><span class="logo-mion">-MION</span>
+      </span>
+    </a>
+    <a href="#reservation" class="nav-cta">Réserver</a>
+  </nav>
+
+  <main>
+
+    <!-- ░░ HERO SECTION ░░ -->
+    <section class="hero" aria-label="Accueil">
+      <div class="hero-inner">
+        <span class="hero-eyebrow">RÉSERVATION RAPIDE</span>
+        <h1 class="hero-title">
+          Réservez votre<br />
+          <em>K-MION</em><br />
+          en moins d'une minute
+        </h1>
+        <p class="hero-sub">Camions 3m³ · 12m³ · 20m³ — disponibles maintenant à Saint-Ouen-l'Aumône</p>
+        <a href="#flotte" class="btn btn--primary btn--hero">
+          <span>Réserver maintenant</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="hero-scroll-indicator" aria-hidden="true">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- ░░ FLOTTE SECTION ░░ -->
+    <section class="section fleet" id="flotte" aria-label="Notre flotte de véhicules">
+      <div class="section-inner">
+        <p class="section-eyebrow">NOTRE FLOTTE</p>
+        <h2 class="section-title">Choisissez le véhicule adapté</h2>
+
+        <div class="fleet-grid" role="list">
+
+          <!-- Carte 3m3 -->
+          <article class="vehicle-card" role="listitem" data-vehicle="3m3" data-price="80" tabindex="0" aria-label="Sélectionner le véhicule 3m3 à 80€/jour">
+            <div class="vehicle-card__badge">3m³</div>
+            <div class="vehicle-card__img-wrap">
+              <img src="assets/truck-3m3.png" alt="Van K-MION 3m³" class="vehicle-card__img" loading="lazy" />
+            </div>
+            <div class="vehicle-card__body">
+              <h3 class="vehicle-card__name">Camion 3m³</h3>
+              <p class="vehicle-card__desc">Idéal studio, petite chambre ou livraison</p>
+              <div class="vehicle-card__footer">
+                <span class="vehicle-card__price"><strong>80€</strong><span>/jour</span></span>
+                <button class="vehicle-card__select" aria-label="Choisir le 3m3" tabindex="-1">Choisir →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Carte 12m3 -->
+          <article class="vehicle-card vehicle-card--featured" role="listitem" data-vehicle="12m3" data-price="110" tabindex="0" aria-label="Sélectionner le véhicule 12m3 à 110€/jour">
+            <div class="vehicle-card__badge">12m³</div>
+            <div class="vehicle-card__popular">Populaire</div>
+            <div class="vehicle-card__img-wrap">
+              <img src="assets/truck-12m3.png" alt="Van K-MION 12m³" class="vehicle-card__img" loading="lazy" />
+            </div>
+            <div class="vehicle-card__body">
+              <h3 class="vehicle-card__name">Camion 12m³</h3>
+              <p class="vehicle-card__desc">Parfait pour un déménagement 2–3 pièces</p>
+              <div class="vehicle-card__footer">
+                <span class="vehicle-card__price"><strong>110€</strong><span>/jour</span></span>
+                <button class="vehicle-card__select" aria-label="Choisir le 12m3" tabindex="-1">Choisir →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Carte 20m3 -->
+          <article class="vehicle-card" role="listitem" data-vehicle="20m3" data-price="150" tabindex="0" aria-label="Sélectionner le véhicule 20m3 à 150€/jour">
+            <div class="vehicle-card__badge">20m³</div>
+            <div class="vehicle-card__img-wrap">
+              <img src="assets/truck-20m3.png" alt="Camion 20m³ K-MION Location" class="vehicle-card__img" loading="lazy" />
+            </div>
+            <div class="vehicle-card__body">
+              <h3 class="vehicle-card__name">Camion 20m³</h3>
+              <p class="vehicle-card__desc">Grand volume pour maison complète</p>
+              <div class="vehicle-card__footer">
+                <span class="vehicle-card__price"><strong>150€</strong><span>/jour</span></span>
+                <button class="vehicle-card__select" aria-label="Choisir le 20m3" tabindex="-1">Choisir →</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ RÉSERVATION SECTION ░░ -->
+    <section class="section reservation" id="reservation" aria-label="Formulaire de réservation">
+      <div class="section-inner">
+        <p class="section-eyebrow">RÉSERVATION</p>
+        <h2 class="section-title">Votre demande en 30 secondes</h2>
+
+        <div class="reservation-card glass">
+
+          <!-- Véhicule sélectionné -->
+          <div class="selected-vehicle">
+            <div class="selected-vehicle__meta">
+              <p class="selected-vehicle__label">VÉHICULE SÉLECTIONNÉ</p>
+              <div class="selected-vehicle__name-wrap">
+                <h3 class="selected-vehicle__name" id="selected-name">Camion 12m³</h3>
+                <span class="selected-vehicle__badge" id="selected-badge">12m³</span>
+              </div>
+            </div>
+            <div class="selected-vehicle__img-wrap">
+              <img id="selected-img" src="assets/truck-12m3.png" alt="Véhicule sélectionné" class="selected-vehicle__img" />
+            </div>
+          </div>
+
+          <!-- Formulaire -->
+          <form class="res-form" id="reservation-form" novalidate>
+
+            <!-- Véhicule (readonly) -->
+            <div class="form-row form-row--full">
+              <label class="form-label" for="input-vehicle">Véhicule choisi</label>
+              <input class="form-input form-input--readonly" id="input-vehicle" name="vehicle" type="text" value="Camion 12m³" readonly aria-readonly="true" />
+            </div>
+
+            <!-- Dates -->
+            <div class="form-row">
+              <label class="form-label" for="input-date-depart">Date de départ</label>
+              <input class="form-input" id="input-date-depart" name="dateDepart" type="date" required aria-required="true" />
+            </div>
+            <div class="form-row">
+              <label class="form-label" for="input-heure-depart">Heure de départ</label>
+              <input class="form-input" id="input-heure-depart" name="heureDepart" type="time" required aria-required="true" />
+            </div>
+            <div class="form-row">
+              <label class="form-label" for="input-date-retour">Date de retour</label>
+              <input class="form-input" id="input-date-retour" name="dateRetour" type="date" required aria-required="true" />
+            </div>
+            <div class="form-row">
+              <label class="form-label" for="input-heure-retour">Heure de retour</label>
+              <input class="form-input" id="input-heure-retour" name="heureRetour" type="time" required aria-required="true" />
+            </div>
+
+            <!-- Contact -->
+            <div class="form-row">
+              <label class="form-label" for="input-nom">Nom complet</label>
+              <input class="form-input" id="input-nom" name="nom" type="text" placeholder="Jean Dupont" required aria-required="true" />
+            </div>
+            <div class="form-row">
+              <label class="form-label" for="input-tel">Téléphone</label>
+              <input class="form-input" id="input-tel" name="telephone" type="tel" placeholder="+33 6 00 00 00 00" required aria-required="true" />
+            </div>
+
+            <!-- Info complémentaire -->
+            <div class="form-row form-row--full">
+              <label class="form-label" for="input-info">Informations complémentaires</label>
+              <textarea class="form-input form-textarea" id="input-info" name="info" placeholder="Étages, adresse de départ, nature du chargement…" rows="3"></textarea>
+            </div>
+
+          </form>
+
+          <!-- Bloc prix -->
+          <div class="price-block" id="price-block" aria-live="polite">
+            <div class="price-block__detail" id="price-detail">Sélectionnez vos dates</div>
+            <div class="price-block__total">
+              <span class="price-block__label">Estimation</span>
+              <span class="price-block__amount" id="price-total">–</span>
+            </div>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="cta-zone">
+            <button class="btn btn--whatsapp" id="btn-whatsapp" type="button" aria-label="Envoyer la demande sur WhatsApp">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span>Envoyer sur WhatsApp</span>
+            </button>
+            <a class="btn btn--call" href="tel:+33600000000" aria-label="Appeler K-MION Location">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Appeler maintenant</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ CONFIANCE SECTION ░░ -->
+    <section class="section trust" id="confiance" aria-label="Localisation et avis clients">
+      <div class="section-inner">
+
+        <div class="trust-grid">
+
+          <!-- Localisation -->
+          <div class="trust-card glass" aria-label="Localisation">
+            <div class="trust-card__icon" aria-hidden="true">📍</div>
+            <h3 class="trust-card__title">Localisation</h3>
+            <p class="trust-card__place">Saint-Ouen-l'Aumône</p>
+            <p class="trust-card__sub">Val-d'Oise (95) — Île-de-France</p>
+            <a class="btn btn--outline" href="https://maps.google.com/?q=Saint-Ouen-l'Aumône" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir Saint-Ouen-l'Aumône dans Google Maps">
+              Ouvrir dans Google Maps
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <!-- Avis -->
+          <div class="trust-card glass" aria-label="Avis clients">
+            <div class="trust-card__icon" aria-hidden="true">⭐</div>
+            <h3 class="trust-card__title">Avis clients</h3>
+            <p class="trust-card__tagline">Service rapide, véhicules propres, réservation simple sur WhatsApp.</p>
+            <div class="reviews" role="list">
+              <blockquote class="review" role="listitem">
+                <p>"Rapide et efficace pour mon déménagement."</p>
+                <footer>— Thomas M.</footer>
+              </blockquote>
+              <blockquote class="review" role="listitem">
+                <p>"Très pratique, je recommande."</p>
+                <footer>— Amina K.</footer>
+              </blockquote>
+              <blockquote class="review" role="listitem">
+                <p>"Bon tarif et réservation facile."</p>
+                <footer>— Lucas B.</footer>
+              </blockquote>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <span class="footer-brand">K-MION<span class="footer-brand--accent"> Location</span></span>
+      <span class="footer-copy">© 2025 · Saint-Ouen-l'Aumône</span>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
